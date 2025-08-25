@@ -1,0 +1,14 @@
+{
+  // 推荐的扩展插件
+  "recommendations": [
+    "mrmaoddxxaa.create-uniapp-view", // 创建 uni-app 页面
+    "uni-helper.uni-helper-vscode", // uni-app 代码提示
+    "evils.uniapp-vscode", // uni-app 文档
+    "uni-helper.uni-app-snippets-vscode", // uni-app 代码片段
+    "Vue.volar", // vue3 官方插件
+    "editorconfig.editorconfig", // editorconfig
+    "dbaeumer.vscode-eslint", // eslint
+    "esbenp.prettier-vscode", // prettier
+    "simonhe.common-intellisense", // 文档助手
+  ]
+}

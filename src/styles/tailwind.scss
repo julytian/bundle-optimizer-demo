@@ -1,0 +1,12 @@
+@use 'tailwindcss/components';
+@use 'tailwindcss/utilities';
+
+@layer components {
+  .c-submit-wrap {
+    @apply safe-area-bottom px-[32rpx] py-[14rpx] bg-white text-normal font-medium text-base shrink-0;
+    box-shadow: 0rpx -4rpx 8rpx 0rpx rgba(51, 51, 51, 0.03);
+  }
+  .c-submit-btn {
+    @apply rounded bg-primary-light text-center leading-[92rpx];
+  }
+}
